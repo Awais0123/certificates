@@ -1,0 +1,302 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7fb;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  padding: 2rem 1.5rem;
+  color: #1a2e44;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* header – minimal and clean */
+.page-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid #d9e2ef;
+  padding-bottom: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.title-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    ;
+
+}
+
+.page-header h1 {
+  font-weight: 500;
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+  color: #1f3a5f;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.page-header h1 span {
+  background: #e5ecf7;
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 0.5rem 2rem;
+  border-radius: 40px;
+  color: #2f4b74;
+}
+
+.sub {
+  color: #4d6a8f;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+/* live count badge */
+.live-count {
+  background: #dce7fb;
+  border-radius: 40px;
+  padding: 0.4rem 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1e4174;
+  border: 1px solid #bdd2f5;
+}
+
+/* grid – simple & professional */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem 1.5rem;
+  margin-top: 1rem;
+}
+
+/* card – only what matters: image & minimal info */
+.cert-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px -6px rgba(0, 30, 60, 0.1);
+  transition: 0.15s ease;
+  border: 1px solid #eef3fc;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.cert-card:hover {
+  box-shadow: 0 16px 28px -10px rgba(20, 50, 80, 0.15);
+  border-color: #cddef7;
+  transform: translateY(-3px);
+}
+
+/* image area – clean background, consistent aspect */
+.cert-image {
+  background: #f1f6fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .5rem .5rem;
+  aspect-ratio: 1.2 / 1;
+  border-bottom: 1px solid #e3eefc;
+  pointer-events: none; /* clicks go to card */
+}
+
+.cert-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 6px 14px -8px #264d8040;
+  transition: transform 0.2s;
+}
+
+/* placeholder style – for demo without actual images */
+.placeholder-img {
+  width: 85%;
+  height: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0.5rem 0.5rem 0.2rem 0.5rem;
+  border: 1px solid #bed5f1;
+  box-shadow: 0 10px 16px -14px #1e3f66;
+}
+
+/* card footer – minimal detail */
+.cert-info {
+  padding: 1rem 1.2rem 1.2rem;
+  background: white;
+  pointer-events: none;
+}
+
+.cert-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+  color: #1c3d62;
+  line-height: 1.3;
+}
+
+.cert-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: #58749e;
+  margin-top: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.cert-meta i {
+  font-style: normal;
+  background: #eaf1fc;
+  padding: 0.2rem 0.5rem;
+  border-radius: 30px;
+  color: #1e4a7a;
+}
+
+/* simple footer */
+.footer-note {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d1e0f2;
+  text-align: center;
+  color: #56759b;
+  font-size: 0.9rem;
+}
+
+/* hint box */
+.array-hint {
+  background: #edf4ff;
+  border-radius: 50px;
+  padding: 0.6rem 1.5rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #1f4973;
+  text-align: center;
+  border: 1px solid #cddefa;
+}
+
+/* 📸 LIGHTBOX (viewer) styles */
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  cursor: pointer;
+  padding: 2rem;
+}
+
+.lightbox-content {
+  max-width: min(90vw, 1100px);
+  max-height: 90vh;
+  background: white;
+  border-radius: 24px;
+  padding: 1.8rem 1.8rem 1.5rem 1.8rem;
+  box-shadow: 0 30px 60px rgba(0, 20, 40, 0.5);
+  display: flex;
+  flex-direction: column;
+  cursor: default;
+  animation: lightboxFade 0.2s;
+}
+
+@keyframes lightboxFade {
+  from {
+    opacity: 0.5;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.lightbox-image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 70vh;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #f9fcff;
+  padding: 1rem;
+  border: 1px solid #e2edff;
+}
+
+.lightbox-image-wrapper img {
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox-caption {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0.5rem;
+}
+
+.lightbox-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #1c3d62;
+}
+
+.lightbox-meta {
+  color: #4f6f98;
+  font-size: 0.95rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.lightbox-close {
+  background: #eaf1fc;
+  border: none;
+  padding: 0.4rem 1.4rem;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1e4174;
+  cursor: pointer;
+  border: 1px solid #c9dcfb;
+  transition: 0.1s;
+}
+
+.lightbox-close:hover {
+  background: #d1e2ff;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 1.2rem;
+  }
+  .lightbox-content {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional certificate showcase · with viewer</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- minimal header (dynamic count will be filled by js) -->
+      <div class="page-header">
+        <div class="title-section">
+          <h1>Muhammad Awais Ali Khan</h1>
+        </div>
+
+        <div>
+          <h1>
+            📁 My Certificates
+            <span id="certCounter">0 items</span>
+          </h1>
+          <div class="sub">
+            Professional credentials & achievements · click any card to view
+          </div>
+        </div>
+        <div class="live-count">
+          <span id="inlineCount">0</span> Certificates
+        </div>
+      </div>
+
+      <!-- certificate grid – dynamically injected from array -->
+      <div class="cert-grid" id="certGridContainer">
+        <!-- JavaScript will fill this -->
+      </div>
+    </div>
+
+    <!-- 📸 LIGHTBOX MODAL (hidden by default) -->
+    <div
+      class="lightbox-overlay"
+      id="lightboxOverlay"
+      onclick="closeLightbox(event)"
+    >
+      <div class="lightbox-content" onclick="event.stopPropagation()">
+        <div class="lightbox-image-wrapper" id="lightboxImageWrapper">
+          <img id="lightboxImg" src="" alt="Certificate preview" />
+        </div>
+        <div class="lightbox-caption">
+          <div>
+            <span class="lightbox-title" id="lightboxTitle"></span>
+            <div class="lightbox-meta" id="lightboxMeta"></div>
+          </div>
+          <button class="lightbox-close" onclick="closeLightbox(event)">
+            ✕ close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./index.js"></script>
+
+    <!-- small note: first card image points to ./assets/images/certiport.jpeg – replace with your actual file or set placeholder:true in array -->
+  </body>
+</html>
