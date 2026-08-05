@@ -1,0 +1,115 @@
+# Auto-generated .gitignore for web
+# Created: 2026-05-11 21:29:27
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Secrets
+*.pem
+*.key
+*.crt
+*.p12
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+
+# Build outputs
+dist/
+build/
+out/
+target/
+bin/
+obj/
+release/
+debug/
+
+# Dependencies (critical for space saving)
+node_modules/
+bower_components/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+*.egg
+venv/
+env/
+.venv/
+.env/
+virtualenv/
+
+# Package manager files
+package-lock.json
+yarn.lock
+composer.lock
+Gemfile.lock
+Cargo.lock
+poetry.lock
+
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.junit/
+test-results/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+
+# System files
+*.dll
+*.exe
+*.so
+*.dylib
+*.class
+*.war
+*.ear
+*.jar
+
+# Web specific
+node_modules/
+bower_components/
+dist/
+build/
+.sass-cache/
+*.css.map
+*.js.map
+.env
+.env.production
+.env.local
